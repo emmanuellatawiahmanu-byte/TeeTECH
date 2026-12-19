@@ -152,4 +152,9 @@ body {
     margin: 0 auto;
 }.hero-circle {
     font-size: 60px !important;
+    margin-left: auto !important;
+    margin-right: 0px !important;
+}
+.tag-one {
+    transform: translateX(90px) !important;
 }
